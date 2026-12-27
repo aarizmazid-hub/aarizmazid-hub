@@ -29,7 +29,6 @@ I'm currently learning how to code and exploring different areas of technology.
 ### Skills & Tools
 - Python (Basic)
 - HTML & CSS (Beginner)
-- Git & GitHub
 - VS Code
 - Arduino
 
